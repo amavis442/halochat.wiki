@@ -12,4 +12,4 @@ if you want to host your own instance, use nginx or other server software that s
 
 Will create this dist folder 
 
-** This project is very pre alpha and should not be used in production. **
+***This project is very pre alpha and should not be used in production.***
